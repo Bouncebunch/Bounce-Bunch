@@ -27,3 +27,4 @@ Other fields: `sub` (line under the hook), hats `ears`, `bobble` and `wrap` (swe
 ## Current plan
 Daily plan (owner, 25 Dec 18:00, cut to fit Zapier's upload limit): THREE videos: 1 race (11:43) and 2 "In this town" episodes (13:43, 17:43).
 Plus 1 explainer video a day (18:23), made by a separate scheduled task: see `formats/explainer/README.md`.
+Plus 1 video at about 8:00 of whichever type was most popular the day before (highest average views), made by its own scheduled task (starts 07:43) and logged with format "popular" and a "type" field.
