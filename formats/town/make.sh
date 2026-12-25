@@ -5,7 +5,7 @@ cd "$(dirname "$0")"
 pip install -q --break-system-packages numpy cairocffi onnxruntime phonemizer-fork espeakng-loader playwright
 python3 -m playwright install chromium >/dev/null
 [ -d node_modules/three ] || npm install --silent
-[ -f three.module.min.js ] || cp node_modules/three/build/three.module.min.js .
+cp node_modules/three/build/three.module.min.js node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js .
 [ -d voice/kokoro-int8-en-v0_19 ] || { mkdir -p voice; curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-en-v0_19.tar.bz2 | tar xj -C voice; }
 python3 tts.py
 python3 film.py s 0 >/dev/null

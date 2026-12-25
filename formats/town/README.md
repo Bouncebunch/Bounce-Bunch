@@ -8,7 +8,8 @@ kit.py lives in formats/, out.mp4 goes in the repo root), and change:
 - town.html: characters, props, camera shots, line start times ST, scene cuts CUTS, effect times, end question
 - mix.py: the sound effects, which are timed to that story
 Recipe: "In this town, every time/everybody <one strange rule>." 3 quick examples, then the narrator says they are
-the exception, gets caught, twist, question for comments. 20-30 s. Original characters only; no Roblox look, brands,
+the exception, gets caught, twist, question for comments. 20-30 s. Original characters only: blocky toy-like people with our own faces (the owner asked for this look on 25 Dec), a crowd,
+mountains and one big caption word at a time. No actual Roblox avatars or logos, brands,
 real people or other creators' scripts or sounds. Light and family-friendly.
 Check before posting: `python3 film.py s 1 5 9 ...` writes stills s0.jpg, s1.jpg ...; look at them for blocked
 faces, clipped text and props in front of the camera (the common mistakes).
