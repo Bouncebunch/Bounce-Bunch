@@ -13,7 +13,7 @@ If no race is found, change `start` or go back to the default physics. Font: Arc
 ## Game types
 - **Escape** (default): rings with gaps, first one out wins. `rings` 4-6; 4 is clearest and quickest.
 - **Last one in** (`"mode":"last"`): one ring, four big characters, anyone who falls out is gone. Extra fields: `out_word` ("IS ASLEEP!"), `win_word`, `win_sub`.
-Other fields: `sub` (line under the hook), hat `ears`.
+Other fields: `sub` (line under the hook), hats `ears` and `bobble`, racer `accent` (a darker colour for very light racers).
 
 ## What works (researched 25 Dec 2026)
 - The first 1-3 seconds decide it: huge faces and the question on frame one, action within about 1.3 seconds.
@@ -21,4 +21,5 @@ Other fields: `sub` (line under the hook), hat `ears`.
 - Give people a side to pick and something to argue about: relatable rivals beat plain colours.
 - Recurring rivals, standings and running jokes give people a reason to come back.
 - YouTube penalises channels whose videos look like one template. Change the game type, theme, colours, joke and pace every time.
-- `queue/` holds ready-made theme files. Use the oldest first, then move it to `themes/` with today's date.
+- `queue/` holds ready-made theme files. Use the first by file name; if it has `title` and `description`, post with those, then move it to `themes/` with today's date.
+- `"plural": true` makes captions read properly for teams ("SPURS TAKE THE LEAD").

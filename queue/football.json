@@ -1,0 +1,40 @@
+{
+ "out": "out.mp4",
+ "rings": 4,
+ "winner": 0,
+ "start": 307510,
+ "spin": 1.15,
+ "hook": "PICK YOUR TEAM",
+ "sub": "FIRST ONE OUT WINS",
+ "question": "WHICH TEAM GETS OUT?",
+ "win_word": "WIN IT!",
+ "cta": "WHO'S NEXT?",
+ "intro_bg": "#BDE8B4",
+ "title": "Pick your team before kick-off ⚽ #shorts",
+ "description": "Liverpool, Chelsea, Spurs or Man City? First one out wins. Comment your team before it starts, and tell us who should race next! ⚽\n\nJust for fun. Not connected to any club or league.\n\n#football #premierleague #shorts",
+ "racers": [
+  {
+   "name": "LIVERPOOL",
+   "color": "#D8202F",
+   "hat": "bobble"
+  },
+  {
+   "name": "CHELSEA",
+   "color": "#1746C7",
+   "hat": "bobble"
+  },
+  {
+   "name": "SPURS",
+   "color": "#E3E6F2",
+   "accent": "#26305F",
+   "hat": "bobble"
+  },
+  {
+   "name": "MAN CITY",
+   "color": "#7CC8F2",
+   "hat": "bobble"
+  }
+ ],
+ "seed": 311202,
+ "plural": true
+}

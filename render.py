@@ -14,9 +14,10 @@ ev=[l.split() for l in open('ev.txt')];ev=[(float(e[0]),e[1],int(e[2]),*map(floa
 mix=lambda a,b,u:tuple(x*(1-u)+y*u for x,y in zip(a,b))
 hx=lambda q:tuple(int(q[i:i+2],16)/255 for i in(1,3,5))
 NAMES=[q['name'] for q in CF['racers']];COL=[hx(q['color']) for q in CF['racers']];HAT=[q.get('hat') for q in CF['racers']]
+ACC=[hx(q.get('accent',q['color'])) for q in CF['racers']]
 lum=lambda q:.3*q[0]+.59*q[1]+.11*q[2]
 CC=[mix(q,(1,1,1),max(0,min(.55,(.5-lum(q))*1.6))) for q in COL]
-BG=[mix(q,(1,1,1),.62) for q in COL];INTRO=hx(CF.get('intro_bg','#D4C2FF'));INK=(.1,.07,.2)
+BG=[mix(q,(1,1,1),.62) for q in ACC];INTRO=hx(CF.get('intro_bg','#D4C2FF'));INK=(.1,.07,.2)
 PRE=1.3;SL=END-.195;R=.3;T1=PRE+SL;T2=T1+(END-SL)/R;TOT=T2+2.5
 def sim(v):
     if v<T1:return v-PRE
@@ -40,6 +41,11 @@ for x in cand:
         continue
     if CAP and x[1]==CAP[-1][1] and x[0]-CAP[-1][0]<3:continue
     CAP.append(x)
+if CF.get('plural'):
+    def pl(q):
+        for x,y in((' TAKES ',' TAKE '),(' SNEAKS ',' SNEAK '),(' IS ',' ARE '),(' STARTS ',' START '),(' FALLS ',' FALL '),(' SLIPS!',' SLIP!'),(' LOSES ',' LOSE ')):q=q.replace(x,y)
+        return q
+    CAP=[(q[0],pl(q[1]),*q[2:]) for q in CAP]
 CAPEND=[min(a[0]+1.9,b) for a,b in zip(CAP,[q[0] for q in CAP[1:]]+[99])]
 OUT={e[2]:(e[0],int(e[3])) for e in ev if e[1]=='O'};OW=CF.get('out_word','IS OUT!')
 if ELIM:
@@ -94,6 +100,9 @@ def ball(c,i,x,y,r,look=(0,0),sq=0,n=(1,0),mood='o',blink=False):
         c.close_path();fs((1,.84,.2))
     elif h=='ears':
         for g in(-1,1):c.move_to(g*r*.45,-r*.85);c.curve_to(g*r*.9,-r*1.25,g*r*1.45,-r*.7,g*r*1.2,-r*.05);c.curve_to(g*r*1.0,-r*.1,g*r*.95,-r*.45,g*r*.45,-r*.85);fs(tuple(.65*q for q in COL[i]))
+    elif h=='bobble':
+        c.arc(0,-r*.62,r*.8,math.pi,2*math.pi);c.close_path();fs(ACC[i]);c.arc(0,-r*1.5,r*.24,0,7);fs((1,1,1))
+        c.rectangle(-r*.88,-r*.84,r*1.76,r*.27);fs((1,1,1))
     elif h=='leaf':
         for g in(-1,1):c.move_to(0,-r*.88);c.curve_to(g*r*.2,-r*1.5,g*r*.8,-r*1.5,g*r*.85,-r*1.3);c.curve_to(g*r*.7,-r*.95,g*r*.3,-r*.85,0,-r*.88);fs((.35,.8,.35))
     c.restore()
@@ -180,10 +189,10 @@ def frame(v,sf,c):
         ball(c,i,x,y-14,31,(0,0),mood='win' if out>0 and i==WIN else 'smile')
         if v<PRE:text(c,NAMES[i],x,y+46,32,mx=176)
         elif ELIM:
-            g=i in OUT and OUT[i][0]<=t;text(c,'OUT' if g else 'IN',x,y+46,32,(.75,.72,.8) if g else COL[i])
+            g=i in OUT and OUT[i][0]<=t;text(c,'OUT' if g else 'IN',x,y+46,32,(.75,.72,.8) if g else ACC[i])
         else:
             for q in range(K):
-                c.arc(x-14*(K-1)+q*28,y+46,10,0,7);c.set_source_rgb(*(COL[i] if q<ls[i] or(out>0 and i==WIN) else (.86,.84,.9)));c.fill_preserve();c.set_source_rgb(*INK);c.set_line_width(3);c.stroke()
+                c.arc(x-14*(K-1)+q*28,y+46,10,0,7);c.set_source_rgb(*(ACC[i] if q<ls[i] or(out>0 and i==WIN) else (.86,.84,.9)));c.fill_preserve();c.set_source_rgb(*INK);c.set_line_width(3);c.stroke()
     if TOT-v<.25:
         u=1-(TOT-v)/.25;c.arc(CX,CY,1500*u,0,7);c.set_source_rgb(*INTRO);c.fill()
 if __name__=='__main__':
