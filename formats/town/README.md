@@ -14,8 +14,8 @@ real people or other creators' scripts or sounds. Light and family-friendly.
 Check before posting: `python3 film.py s 1 5 9 ...` writes stills s0.jpg, s1.jpg ...; look at them for blocked
 faces, clipped text and props in front of the camera (the common mistakes).
 
-## Voice and story (owner, 25 Dec 15:46)
-Narrator: American male (voice 5 in tts.py), fast (speed 1.22), no pitch shift; keep it for every episode. British spelling in titles.
+## Voice and story (owner, 25 Dec 16:11: the old voice was 'awful')
+Narrator: formats/voice.py (calm American male, am_michael, speed 1.08, no pitch shift for normal lines).
 It is not a copy of any creator's voice; never clone one.
 Story, like the popular ones but always our own premise and script: the rule in the first sentence and visible in frame one;
 then quick examples every 2-3 s, each bigger than the last; then "But one day..." the rule hits the narrator; a twist, and
