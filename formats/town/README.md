@@ -22,3 +22,7 @@ then quick examples every 2-3 s, each bigger than the last; then "But one day...
 cut on a cliffhanger. Short sentences, no filler. Never reuse another creator's premise (for example "everything almost
 happens"), lines or sounds.
 ST and CUT in town.html must be set from the new line lengths in lines.json, so there are no long silences.
+
+## Hero (owner approved 25 Dec 15:58)
+Pip is the narrator of every episode: chr('#12b3a6','hero') in town.html (the `red` variable): orange quiff, teal jumper,
+purple and yellow scarf, yellow wellies, moving eyebrows. Keep Pip's look the same; other characters can change.
