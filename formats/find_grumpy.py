@@ -5,13 +5,13 @@ RD=[(3,4,(1,2),'sad'),(5,6,(3,1),'sad'),(7,9,(1,6),'sad')]  # columns, rows, ans
 LEN,SHOW=[4.4,5.2,6.0],1.5;ST=[0,4.4,9.6];END=15.6;TOT=18.0
 BGS=[hx('#FFE08A'),hx('#FFB9C6'),hx('#B9CCFF')];SP=hx('#3DAA50')
 def frame(c,t):
-    if t>=END:
+    if t>=END-1e-6:
         o=t-END;rays(c,hx('#BDE8B4'),t);text(c,'HOW MANY',540,230,120,WHITE,INK,26,.5+.5*back(o/.25));text(c,'DID YOU GET?',540,360,120,WHITE,INK,26,.5+.5*back((o-.1)/.25))
         face(c,540,900+math.sin(o*7)*14,255*back(o/.35)+.1,SP,(0,-.2),'sad','leaf')
         if o>.5:text(c,'0, 1, 2 OR 3?',540,1330,100,INK,None,0,.6+.4*back((o-.5)/.2))
         if o>.5:text(c,'BE HONEST',540,1440,58)
         return
-    k=max(i for i in range(3) if ST[i]<=t);u=t-ST[k];n,m,ans,mood=RD[k];rays(c,BGS[k],t);rev=u>LEN[k]-SHOW
+    k=max(i for i in range(3) if ST[i]<=t+1e-6);u=t-ST[k];n,m,ans,mood=RD[k];rays(c,BGS[k],t);rev=u>LEN[k]-SHOW
     text(c,'FIND THE',540,150,70);text(c,'GRUMPY SPROUT',540,255,118,WHITE,INK,26,1.1-.1*cl(u*6))
     x0,x1,y0,y1=70,1010,400,1400;cw=(x1-x0)/n;ch=(y1-y0)/m;r=min(cw,ch)*.36
     for j in range(m):

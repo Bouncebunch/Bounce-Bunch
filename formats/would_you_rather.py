@@ -30,12 +30,12 @@ Q=[('TURKEY SANDWICH','FOR EVERY MEAL',sandwich,'PUDDING','FOR EVERY MEAL',puddi
    ('WASH UP','EVERYTHING',plates,'BUILD EVERY TOY','NO INSTRUCTIONS',robot,[0,1,1,0])]
 CO=[(hx('#FF8E7A'),hx('#7FB2FF')),(hx('#8FD6C0'),hx('#C6A5FF')),(hx('#FFC45E'),hx('#F79AC8'))]
 def frame(c,t):
-    if t>=END:
+    if t>=END-1e-6:
         o=t-END;rays(c,hx('#D4C2FF'),t);text(c,'THE BUNCH',540,220,120,WHITE,INK,26,.5+.5*back(o/.2));text(c,'HAS VOTED',540,345,120,WHITE,INK,26,.5+.5*back((o-.08)/.2))
         for i,(q,h) in enumerate(BUNCH):face(c,330+420*(i%2),700+390*(i//2)-abs(math.sin(o*6+i))*30,150*back((o-.05*i)/.3)+.1,q,(0,-.2),'win',h)
         if o>.5:text(c,'YOUR TURN!',540,1420,104,INK,None,0,.6+.4*back((o-.5)/.2))
         return
-    k=int(t/L);u=t-k*L;a=Q[k];first=k==0
+    k=min(2,int(t/L+1e-6));u=t-k*L;a=Q[k];first=k==0
     for s in(0,1):
         inn=1 if first else ease(u/.3);c.save();c.translate((-1 if s==0 else 1)*(1-inn)*1080,0);c.rectangle(0,853*s,1080,853+s*300);c.set_source_rgb(*CO[k][s]);c.fill()
         cy=590 if s==0 else 1200;g=1+.03*math.sin(t*4+s*2);won=u>V
