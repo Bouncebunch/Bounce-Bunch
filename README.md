@@ -21,5 +21,5 @@ Other fields: `sub` (line under the hook), hats `ears` and `bobble`, racer `acce
 - Give people a side to pick and something to argue about: relatable rivals beat plain colours.
 - Recurring rivals, standings and running jokes give people a reason to come back.
 - YouTube penalises channels whose videos look like one template. Change the game type, theme, colours, joke and pace every time.
-- `queue/` holds ready-made theme files. Use the first by file name; if it has `title` and `description`, post with those, then move it to `themes/` with today's date.
+- `trends/YYYY-MM-DD.md` holds the plan for each day's three slots; follow it. `spare/` holds finished ideas to use when a slot has no plan.
 - `"plural": true` makes captions read properly for teams ("SPURS TAKE THE LEAD").
