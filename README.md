@@ -26,3 +26,4 @@ Other fields: `sub` (line under the hook), hats `ears`, `bobble` and `wrap` (swe
 
 ## Current plan
 Daily plan (owner, 25 Dec 14:28): FIVE videos: 3 races (11:43, 15:43, 19:43) and 2 "In this town" episodes (13:43, 17:43).
+Plus 2 explainer videos a day (owner, 25 Dec 17:39), made by a separate scheduled task: see `formats/explainer/README.md`.
