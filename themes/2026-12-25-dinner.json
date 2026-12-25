@@ -1,0 +1,33 @@
+{
+ "out": "out.mp4",
+ "winner": 1,
+ "start": 50000,
+ "rings": 5,
+ "hook": "PICK YOUR DINNER",
+ "question": "WHO ESCAPES THE PLATE?",
+ "cta": "WHO DID YOU PICK?",
+ "intro_bg": "#BFE3C4",
+ "racers": [
+  {
+   "name": "TURKEY",
+   "color": "#9A5A2E",
+   "hat": "crown"
+  },
+  {
+   "name": "SPROUT",
+   "color": "#2FA84F",
+   "hat": "leaf"
+  },
+  {
+   "name": "ROASTIE",
+   "color": "#FFC22E",
+   "hat": "party"
+  },
+  {
+   "name": "CRANBERRY",
+   "color": "#D81E3A",
+   "hat": "santa"
+  }
+ ],
+ "seed": 55312
+}
