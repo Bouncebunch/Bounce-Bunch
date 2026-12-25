@@ -32,7 +32,7 @@ for(let i=0;i<10;i++){const c=new T.Group();c.position.set(-50+rnd()*100,26+rnd(
 const INK='#1a1230';
 const SKIN=['#ffc98f','#e8a56c','#b87445','#ffdcae','#8d5535'],HAIR=['#5a3216','#1f1a17','#e8b93c','#b4481f','#8b8f99'];let nc=0;
 const rb=(w,h,d,r=.07)=>new RoundedBoxGeometry(w,h,d,3,r);
-function chr(col,hat){const g=new T.Group(),b=new T.Group();S.add(g);g.add(b);b.position.y=1.02;const k=nc++,m=mat(col,.55),sk=mat(SKIN[k%5],.6),hr=mat(HAIR[(k*3+1)%5],.7);
+function chr(col,hat){const g=new T.Group(),b=new T.Group();S.add(g);g.add(b);b.position.y=1.02;const k=nc++,m=mat(col,.55),sk=mat(SKIN[hat==='hero'?4:k%5],.6),hr=mat(HAIR[(k*3+1)%5],.7);
  mesh(rb(.82,.64,.44),m,[0,-.31,0],b);mesh(rb(.86,.76,.74,.14),sk,[0,.39,0],b);
  if(hat!=='flat'&&hat!=='hero'){mesh(rb(.92,.2,.8,.07),hr,[0,.76,-.02],b);mesh(rb(.92,.52,.16,.06),hr,[0,.52,-.35],b)}
  const fc=new T.Group();fc.position.set(0,.38,-.052);fc.scale.setScalar(.75);b.add(fc);

@@ -26,3 +26,5 @@ ST and CUT in town.html must be set from the new line lengths in lines.json, so 
 ## Hero (owner approved 25 Dec 15:58)
 Pip is the narrator of every episode: chr('#12b3a6','hero') in town.html (the `red` variable): brown curly hair, teal jumper,
 purple and yellow scarf, yellow wellies, moving eyebrows. Keep Pip's look the same; other characters can change.
+
+Before writing a new story, check the top of today's trends/YYYY-MM-DD.md for a READY episode for your slot.
