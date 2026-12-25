@@ -24,5 +24,5 @@ Other fields: `sub` (line under the hook), hats `ears` and `bobble`, racer `acce
 - `trends/YYYY-MM-DD.md` holds the plan for each day's three slots; follow it. `spare/` holds finished ideas to use when a slot has no plan.
 - `"plural": true` makes captions read properly for teams ("SPURS TAKE THE LEAD").
 
-## Current plan (from 25 Dec 2026, 14:22)
-Two "In this town" 3D episodes a day, about 11:43 and 17:43 London time. See formats/town/README.md.
+## Current plan
+Daily plan (owner, 25 Dec 14:28): FIVE videos: 3 races (11:43, 15:43, 19:43) and 2 "In this town" episodes (13:43, 17:43).

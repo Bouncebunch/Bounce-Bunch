@@ -1,4 +1,4 @@
-# "In this town" 3D episodes (the owner's chosen format from 25 Dec 2026: two a day)
+# "In this town" 3D episodes (the owner's chosen format from 25 Dec 2026: two a day, alongside three races)
 `./make.sh` builds the episode in this folder into out.mp4 in the repo root; then `./host.sh SLUG` from the root.
 First episode (posted, lie-shrinking): this code as committed. NEVER repost it.
 
