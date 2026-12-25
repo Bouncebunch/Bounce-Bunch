@@ -1,0 +1,14 @@
+# "In this town" 3D episodes (the owner's chosen format from 25 Dec 2026: two a day)
+`./make.sh` builds the episode in this folder into out.mp4 in the repo root; then `./host.sh SLUG` from the root.
+First episode (posted, lie-shrinking): this code as committed. NEVER repost it.
+
+Each new episode needs a NEW story: copy this folder to formats/town-episodes/SLUG (then fix the two `..` paths:
+kit.py lives in formats/, out.mp4 goes in the repo root), and change:
+- tts.py: the lines L (and which line numbers get the higher "shrunk" pitch)
+- town.html: characters, props, camera shots, line start times ST, scene cuts CUTS, effect times, end question
+- mix.py: the sound effects, which are timed to that story
+Recipe: "In this town, every time/everybody <one strange rule>." 3 quick examples, then the narrator says they are
+the exception, gets caught, twist, question for comments. 20-30 s. Original characters only; no Roblox look, brands,
+real people or other creators' scripts or sounds. Light and family-friendly.
+Check before posting: `python3 film.py s 1 5 9 ...` writes stills s0.jpg, s1.jpg ...; look at them for blocked
+faces, clipped text and props in front of the camera (the common mistakes).

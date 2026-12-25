@@ -23,3 +23,6 @@ Other fields: `sub` (line under the hook), hats `ears` and `bobble`, racer `acce
 - YouTube penalises channels whose videos look like one template. Change the game type, theme, colours, joke and pace every time.
 - `trends/YYYY-MM-DD.md` holds the plan for each day's three slots; follow it. `spare/` holds finished ideas to use when a slot has no plan.
 - `"plural": true` makes captions read properly for teams ("SPURS TAKE THE LEAD").
+
+## Current plan (from 25 Dec 2026, 14:22)
+Two "In this town" 3D episodes a day, about 11:43 and 17:43 London time. See formats/town/README.md.
