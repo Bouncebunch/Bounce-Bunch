@@ -1,0 +1,39 @@
+{
+ "out": "out.mp4",
+ "mode": "last",
+ "winner": 3,
+ "start": 48211,
+ "hook": "LAST IN THE TUB?",
+ "sub": "WHICH CHOCOLATE GETS LEFT?",
+ "question": "CHRISTMAS CHOCOLATES...",
+ "out_word": "IS EATEN!",
+ "win_word": "IS LEFT!",
+ "win_sub": "every single year",
+ "cta": "WHO EATS COCONUT?",
+ "intro_bg": "#FFD9A8",
+ "racers": [
+  {
+   "name": "TOFFEE",
+   "color": "#F5C518",
+   "hat": "wrap"
+  },
+  {
+   "name": "FUDGE",
+   "color": "#F0449A",
+   "hat": "wrap"
+  },
+  {
+   "name": "MINT",
+   "color": "#1FAE6B",
+   "hat": "wrap"
+  },
+  {
+   "name": "COCONUT",
+   "color": "#2F6BFF",
+   "hat": "wrap"
+  }
+ ],
+ "title": "Which chocolate gets left in the tub? 🍫 #shorts",
+ "description": "Toffee, fudge, mint or coconut? Pick the one you think nobody eats before it starts. Which one is always left at yours? 👇\n\n#christmas #chocolate #shorts",
+ "seed": 48387
+}

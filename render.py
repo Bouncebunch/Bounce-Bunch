@@ -103,6 +103,10 @@ def ball(c,i,x,y,r,look=(0,0),sq=0,n=(1,0),mood='o',blink=False):
     elif h=='bobble':
         c.arc(0,-r*.62,r*.8,math.pi,2*math.pi);c.close_path();fs(ACC[i]);c.arc(0,-r*1.5,r*.24,0,7);fs((1,1,1))
         c.rectangle(-r*.88,-r*.84,r*1.76,r*.27);fs((1,1,1))
+    elif h=='wrap':
+        lt=mix(COL[i],(1,1,1),.55);c.move_to(-r*.2,-r*.9)
+        for px,py in((-.85,-1.55),(-.5,-1.5),(-.28,-1.8),(0,-1.55),(.28,-1.8),(.5,-1.5),(.85,-1.55),(.2,-.9)):c.line_to(px*r,py*r)
+        c.close_path();fs(lt);c.save();c.translate(0,-r*.92);c.scale(1,.55);c.arc(0,0,r*.34,0,7);c.restore();fs(COL[i])
     elif h=='leaf':
         for g in(-1,1):c.move_to(0,-r*.88);c.curve_to(g*r*.2,-r*1.5,g*r*.8,-r*1.5,g*r*.85,-r*1.3);c.curve_to(g*r*.7,-r*.95,g*r*.3,-r*.85,0,-r*.88);fs((.35,.8,.35))
     c.restore()
