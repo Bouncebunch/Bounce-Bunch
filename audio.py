@@ -15,7 +15,7 @@ clap=rng.normal(size=6000)*np.exp(-np.arange(6000)/1100)
 m=CF['seed'];TR=m%5-2;PR=[[[57,60,64],[53,57,60],[48,52,55],[55,59,62]],[[48,52,55],[57,60,64],[53,57,60],[55,59,62]],[[53,57,60],[55,59,62],[57,60,64],[48,52,55]]][m%3]
 CH=[[n+TR for n in c] for c in PR];bt=60/[150,140,158,146][m%4]
 def vid(s):return s+PRE if s<SL else T1+(s-SL)/R
-for q in range(3):add(q*.8,mar(72,.5),.5)
+for q in range(3):add(q*.43,mar(72+q*4,.4),.5)
 add(PRE,mar(84,.7),.6)
 b=0
 while b*bt<SL-.05:
@@ -34,6 +34,7 @@ for e in ev:
         if s-last[i]<.05 or imp<120:continue
         last[i]=s;ch=CH[int(s/bt/4)%4];k=int(e[3]) if e[1]=='W' else 2
         sc=ch+[x+12 for x in ch]+[x+24 for x in ch];add(v,mar(sc[min(8,k+i)]+12),.05+.17*min(1,imp/700),(i-1.5)/2)
+    elif e[1]=='O' and v<T1:add(v,sweep(620,110,.5),.45);add(v,clap,.2)
     elif e[1]=='U':add(v,sweep(400,1100+150*e[3],.14),.22)
     elif e[1]=='D':add(v,sweep(700,180,.28),.2)
 add(T1,sweep(120,900,T2-T1),.3)

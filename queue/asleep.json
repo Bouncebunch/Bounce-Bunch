@@ -1,0 +1,37 @@
+{
+ "out": "out.mp4",
+ "mode": "last",
+ "winner": 3,
+ "start": 100,
+ "hook": "WHO FALLS ASLEEP?",
+ "sub": "LAST ONE AWAKE WINS",
+ "question": "AFTER CHRISTMAS DINNER...",
+ "out_word": "IS ASLEEP!",
+ "win_word": "WINS!",
+ "cta": "WHO IS IT AT YOURS?",
+ "intro_bg": "#C9D4FF",
+ "racers": [
+  {
+   "name": "GRANDAD",
+   "color": "#2F6BFF",
+   "hat": "party"
+  },
+  {
+   "name": "MUM",
+   "color": "#F0449A",
+   "hat": "crown"
+  },
+  {
+   "name": "DAD",
+   "color": "#2FA84F",
+   "hat": "santa"
+  },
+  {
+   "name": "THE DOG",
+   "color": "#F2A93B",
+   "hat": "ears"
+  }
+ ],
+ "seed": 156,
+ "win_sub": "last one awake"
+}
