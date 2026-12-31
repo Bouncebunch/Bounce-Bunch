@@ -1,0 +1,39 @@
+{
+ "out": "out.mp4",
+ "winner": 2,
+ "start": 73519,
+ "rings": 4,
+ "gap": 2.1,
+ "gravity": 600,
+ "spin": 1.1,
+ "hook": "FIRST TO MELT?",
+ "sub": "NEW YEAR'S EVE SNOWMEN",
+ "question": "WHICH SNOWMAN MELTS?",
+ "cta": "WHO MELTS FIRST?",
+ "intro_bg": "#CDEBFF",
+ "racers": [
+  {
+   "name": "CARROT",
+   "color": "#FF8A1F",
+   "hat": "santa"
+  },
+  {
+   "name": "COAL",
+   "color": "#2A2A36",
+   "hat": "crown"
+  },
+  {
+   "name": "PEBBLE",
+   "color": "#2F9BFF",
+   "hat": "party"
+  },
+  {
+   "name": "BUTTON",
+   "color": "#F0449A",
+   "hat": "leaf"
+  }
+ ],
+ "title": "Which snowman melts first? ⛄ #shorts",
+ "description": "Carrot, coal, pebble or button? Pick the snowman you think melts first before the countdown ends. Who's your pick? 👇\n\n#newyearseve #snowman #shorts",
+ "seed": 76373
+}
