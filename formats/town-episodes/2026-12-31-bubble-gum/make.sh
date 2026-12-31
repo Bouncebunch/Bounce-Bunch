@@ -1,0 +1,15 @@
+#!/bin/bash
+# make.sh : builds the episode in this folder into out.mp4 in the repo root. About 5 minutes.
+set -e
+cd "$(dirname "$0")"
+pip install -q --break-system-packages numpy cairocffi kokoro-onnx playwright
+[ -d node_modules/three ] || npm install --silent
+cp node_modules/three/build/three.module.min.js node_modules/three/examples/jsm/geometries/RoundedBoxGeometry.js .
+python3 tts.py
+python3 film.py s 0 >/dev/null
+N=$(python3 -c "import json;print(round(json.load(open('time.json'))['TOT']*30))"); H=$((N/2))
+python3 film.py r 0 $H p0 & A=$!; python3 film.py r $H $N p1 & B=$!; wait $A; wait $B
+python3 mix.py
+printf "file p0.mp4\nfile p1.mp4\n" > l.txt
+ffmpeg -y -loglevel error -f concat -i l.txt -i mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest ../../../out.mp4
+echo "out.mp4 ready"
