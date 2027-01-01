@@ -130,5 +130,16 @@
   "visibility": "public",
   "theme": "blow a bubble and you float away",
   "format": "in-this-town"
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:44",
+  "slug": "2027-01-01-sparkler",
+  "title": "Which sparkler fizzles out first? 🎆 #shorts",
+  "video_id": "KjmwCWCX4Jw",
+  "visibility": "public",
+  "winner": "ROCKET",
+  "theme": "new year sparklers",
+  "format": "race"
  }
 ]

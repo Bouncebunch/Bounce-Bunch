@@ -1,0 +1,39 @@
+{
+ "out": "out.mp4",
+ "winner": 2,
+ "start": 48213,
+ "rings": 4,
+ "gap": 2.0,
+ "gravity": 600,
+ "spin": 1.2,
+ "hook": "FIRST TO FADE?",
+ "sub": "NEW YEAR SPARKLERS",
+ "question": "WHICH SPARKLER FIZZLES?",
+ "cta": "WHO FIZZLES FIRST?",
+ "intro_bg": "#FFF3C4",
+ "racers": [
+  {
+   "name": "SPARKY",
+   "color": "#FFD400",
+   "hat": "party"
+  },
+  {
+   "name": "GLITTER",
+   "color": "#FF3B7F",
+   "hat": "crown"
+  },
+  {
+   "name": "ROCKET",
+   "color": "#3BD1FF",
+   "hat": "santa"
+  },
+  {
+   "name": "CONFETTI",
+   "color": "#7DDC3B",
+   "hat": "leaf"
+  }
+ ],
+ "title": "Which sparkler fizzles out first? 🎆 #shorts",
+ "description": "Sparky, glitter, rocket or confetti? Pick the sparkler you think fizzles out first before the countdown ends. Who's your pick? 👇\n\n#newyear #sparkler #shorts",
+ "seed": 48317
+}
