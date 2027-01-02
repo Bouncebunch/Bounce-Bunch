@@ -1,0 +1,39 @@
+{
+ "out": "out.mp4",
+ "winner": 1,
+ "start": 31847,
+ "rings": 4,
+ "gap": 2.0,
+ "gravity": 600,
+ "spin": 1.2,
+ "hook": "FIRST TO POP?",
+ "sub": "PARTY BALLOONS",
+ "question": "WHICH BALLOON POPS?",
+ "cta": "WHO POPS FIRST?",
+ "intro_bg": "#E6F7FF",
+ "racers": [
+  {
+   "name": "BOBBLE",
+   "color": "#FF3B3B",
+   "hat": "party"
+  },
+  {
+   "name": "ZIGZAG",
+   "color": "#FFD400",
+   "hat": "crown"
+  },
+  {
+   "name": "DOODLE",
+   "color": "#3BD1FF",
+   "hat": "santa"
+  },
+  {
+   "name": "SPOTTY",
+   "color": "#7DDC3B",
+   "hat": "leaf"
+  }
+ ],
+ "title": "Which balloon pops first? 🎈 #shorts",
+ "description": "Bobble, zigzag, doodle or spotty? Pick the balloon you think pops first before the countdown ends. Who's your pick? 👇\n\n#balloon #party #shorts",
+ "seed": 37528
+}
